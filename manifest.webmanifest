@@ -1,0 +1,30 @@
+{
+  "name": "Ôn Thi Đấu Thầu 430 Câu (TB 2775/2026)",
+  "short_name": "Ôn Đấu Thầu",
+  "description": "Ứng dụng ôn thi trắc nghiệm 430 câu hỏi nghiệp vụ chuyên môn về đấu thầu kèm đáp án chuẩn theo Thông báo 2775/TB-QLĐT ngày 22/10/2026.",
+  "lang": "vi",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f8f7",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
